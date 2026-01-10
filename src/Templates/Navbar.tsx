@@ -6,8 +6,8 @@ const Navbar = () => {
       <div className="container mx-auto flex justify-between items-center">
         
         {/* Logo / Title */}
-        <h1 className="text-xl font-semibold">
-          MyApp
+        <h1 className="text-xl text-gray-300 font-semibold">
+           NVC Training Center
         </h1>
 
         {/* Menu */}

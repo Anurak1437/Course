@@ -1,13 +1,17 @@
-import React from 'react'
-import MainLayout from '../Templates/MainLayout'
+import React from "react";
+import MainLayout from "../Templates/MainLayout";
 
 const Home = () => {
-    return (
-        <MainLayout>
-            <hr />
-            <img src="/images/Welcome.jpg" alt="Images" style={{ width: '100%', height: '90vh', objectFit: 'cover' }}/>
-        </MainLayout>
-    )
-}
+  return (
+    <MainLayout>
+      <hr className="border-gray-300" />
 
-export default Home
+      <div className="w-full h-[90vh] overflow-hidden">
+        <img src="/images/Welcome.jpg" alt="Image" className="w-full h-full object-cover"
+        />
+      </div>
+    </MainLayout>
+  );
+};
+
+export default Home;
